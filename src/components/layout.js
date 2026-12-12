@@ -1,3 +1,4 @@
+import { asset } from '../utils/asset.js';
 import { icon } from '../utils/icons.js';
 import { favoriteCount, fontScaleLabel } from '../utils/storage.js';
 
@@ -59,6 +60,14 @@ export const footer = () => `
         <div>
           <strong>于佳宜的成长日记</strong>
           <p>一个三岁女孩和她五个好朋友的 35 个幼儿园小故事。</p>
+        </div>
+      </div>
+
+      <div class="site-footer__dad-note">
+        <img src="${asset('images/characters/dad.webp')}" alt="佳宜爸爸" width="900" height="1200" loading="lazy" />
+        <div>
+          <strong>佳宜爸爸的话</strong>
+          <p>这些日记，是佳宜眼中的世界，也是我陪她慢慢长大的记录。</p>
         </div>
       </div>
 
