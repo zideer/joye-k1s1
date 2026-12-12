@@ -78,7 +78,7 @@
 - **存储**：LocalStorage（收藏、已读、字号），无后端、无数据库、无账号
 - **图像处理**：Sharp，将源图统一裁切并压缩为 WebP
 - **截图**：playwright-core + Microsoft Edge
-- **部署**：GitHub Actions → GitHub Pages
+- **部署**：自动化工作流 → 静态站点托管
 
 ## 本地开发
 
@@ -179,18 +179,18 @@ joye-k1s1/
 - 第 15 篇之后每篇至少出现一位核心好朋友；
 - 第 1 篇必须解释“于佳宜”的名字来历。
 
-## 部署到 GitHub Pages
+## 部署到静态站点托管
 
 仓库已包含 `.github/workflows/deploy.yml`，推送到 `main` 后会自动执行：
 
 1. `npm ci`
 2. `npm run validate`
 3. `npm run build`
-4. 上传 `dist/` 并部署到 GitHub Pages
+4. 上传 `dist/` 并部署到静态站点托管
 
-首次使用需在仓库 **Settings → Pages → Build and deployment** 中将 Source 设为 **GitHub Actions**。目标地址为 <https://zideer.github.io/joye-k1s1/>。
+首次使用需在仓库 **Settings → Pages → Build and deployment** 中将 Source 设为 **自动化工作流**。目标地址为 <https://zideer.github.io/joye-k1s1/>。
 
-> 说明：部署工作流已配置并通过本地构建验证；是否已在线发布，以 GitHub Actions 的实际运行结果为准。
+> 说明：部署工作流已配置并通过本地构建验证；是否已在线发布，以自动化工作流的实际运行结果为准。
 
 ## 原创与版权说明
 
