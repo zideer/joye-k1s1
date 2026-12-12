@@ -10,6 +10,8 @@ import { aboutPage } from './pages/about.js';
 import { notFoundPage } from './pages/not-found.js';
 import { initRouter, navigate } from './router.js';
 import { asset } from './utils/asset.js';
+import { clamp } from './utils/dom.js';
+import { icon } from './utils/icons.js';
 import { updateSEO } from './utils/seo.js';
 import {
   applyFontScale,
@@ -46,6 +48,7 @@ export const initApp = () => {
   let menuOpen = false;
   let firstRender = true;
   let currentPath = '';
+  let scrollFrame = 0;
 
   const toast = document.getElementById('toast');
 
@@ -57,6 +60,24 @@ export const initApp = () => {
     toastTimer = window.setTimeout(() => {
       toast.classList.remove('is-visible');
     }, 2600);
+  };
+
+  const updateBackToTop = () => {
+    const button = root.querySelector('[data-back-to-top]');
+    if (!button) return;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const ratio = max > 0 ? clamp(window.scrollY / max, 0, 1) : 0;
+    button.style.setProperty('--progress', String(ratio * 100));
+    button.classList.toggle('is-visible', window.scrollY > 240);
+    button.setAttribute('aria-label', `返回顶部，当前阅读进度 ${Math.round(ratio * 100)}%`);
+  };
+
+  const onGlobalScroll = () => {
+    if (scrollFrame) return;
+    scrollFrame = window.requestAnimationFrame(() => {
+      scrollFrame = 0;
+      updateBackToTop();
+    });
   };
 
   const closeMenu = () => {
@@ -143,6 +164,14 @@ export const initApp = () => {
       return;
     }
 
+    const backToTop = event.target.closest('[data-back-to-top]');
+    if (backToTop) {
+      event.preventDefault();
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, left: 0, behavior: reduced ? 'auto' : 'smooth' });
+      return;
+    }
+
     const menuToggle = event.target.closest('[data-menu-toggle]');
     if (menuToggle) {
       event.preventDefault();
@@ -212,6 +241,9 @@ export const initApp = () => {
       ${header(route.path)}
       <main id="main" class="site-main" tabindex="-1">${content}</main>
       ${footer()}
+      <button class="back-to-top" type="button" data-back-to-top aria-label="返回顶部" title="返回顶部">
+        ${icon('arrowUp')}
+      </button>
     `;
 
     const meta = (!isNotFound && page.getMeta ? page.getMeta(route) : null) ?? {
@@ -226,6 +258,7 @@ export const initApp = () => {
     if (scrollTop) {
       window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
     }
+    updateBackToTop();
 
     if (!firstRender) {
       const main = root.querySelector('#main');
@@ -235,8 +268,13 @@ export const initApp = () => {
   };
 
   root.addEventListener('click', onRootClick);
+  window.addEventListener('scroll', onGlobalScroll, { passive: true });
+  window.addEventListener('resize', onGlobalScroll);
   document.addEventListener('keydown', onKeydown);
   window.addEventListener('joye:storage', onStorageEvent);
+  window.addEventListener('joye:toast', (event) => {
+    if (typeof event.detail === 'string') showToast(event.detail);
+  });
   document.addEventListener('error', onImageError, true);
   window.addEventListener('pagehide', () => {
     if (typeof cleanupPage === 'function') cleanupPage();
