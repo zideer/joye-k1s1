@@ -1,8 +1,8 @@
 export default {
   id: 31,
   title: '李文允的小小生日会',
-  date: '2023-01-16',
-  age: '3 岁',
+  date: '2024-01-16',
+  age: '3 岁 6 个月',
   chapter: 5,
   category: 'friendship',
   keywords: ['李文允', '生日会', '小蛋糕', '小汽车', '分享'],

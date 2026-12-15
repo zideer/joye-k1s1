@@ -1,8 +1,8 @@
 export default {
   id: 34,
   title: '我的幼儿园已经不陌生了',
-  date: '2023-01-19',
-  age: '3 岁',
+  date: '2024-01-19',
+  age: '3 岁 6 个月',
   chapter: 5,
   category: 'growth',
   keywords: ['幼儿园', '熟悉', '地图', '回忆', '长大'],

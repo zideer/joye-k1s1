@@ -1,8 +1,8 @@
 export default {
   id: 5,
-  title: '2022年9月1日，我上幼儿园啦',
-  date: '2022-09-01',
-  age: '3 岁',
+  title: '9月1日，我上幼儿园啦',
+  date: '2023-09-01',
+  age: '3 岁 1 个月',
   chapter: 1,
   category: 'growth',
   keywords: ['入园第一天', '说再见', '林老师', '小汽车', '点心'],

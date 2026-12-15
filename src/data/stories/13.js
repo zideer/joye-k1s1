@@ -1,8 +1,8 @@
 export default {
   id: 13,
   title: '我的玩具可以借给你吗',
-  date: '2022-10-18',
-  age: '3 岁',
+  date: '2023-10-18',
+  age: '3 岁 3 个月',
   chapter: 2,
   category: 'growth',
   keywords: ['借玩具', '轮流', '沙漏', '小话筒', '等待'],

@@ -1,8 +1,8 @@
 export default {
   id: 29,
   title: '爸爸电脑里的小虫子',
-  date: '2023-01-12',
-  age: '3 岁',
+  date: '2024-01-12',
+  age: '3 岁 6 个月',
   chapter: 5,
   category: 'family',
   keywords: ['爸爸', '程序员', 'Bug', '小虫子', '瓢虫'],

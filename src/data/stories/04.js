@@ -1,8 +1,8 @@
 export default {
   id: 4,
   title: '我不想和妈妈说再见',
-  date: '2022-08-31',
-  age: '3 岁',
+  date: '2023-08-31',
+  age: '3 岁 1 个月',
   chapter: 1,
   category: 'emotion',
   keywords: ['说再见', '妈妈', '担心', '手心吻', '入园前夜'],

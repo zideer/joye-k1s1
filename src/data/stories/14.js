@@ -1,8 +1,8 @@
 export default {
   id: 14,
   title: '今天谁和我一起吃点心',
-  date: '2022-10-25',
-  age: '3 岁',
+  date: '2023-10-25',
+  age: '3 岁 3 个月',
   chapter: 2,
   category: 'school',
   keywords: ['点心', '座位', '李文允', '魏佳悦', '小约定'],

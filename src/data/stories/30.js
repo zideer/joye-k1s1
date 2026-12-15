@@ -1,8 +1,8 @@
 export default {
   id: 30,
   title: '妈妈今天来接我了',
-  date: '2023-01-13',
-  age: '3 岁',
+  date: '2024-01-13',
+  age: '3 岁 6 个月',
   chapter: 5,
   category: 'family',
   keywords: ['妈妈', '接园', '等待', '门口', '抱抱'],

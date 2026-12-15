@@ -90,7 +90,7 @@ const faqs = [
 
 export const aboutPage = {
   title: '关于我们',
-  description: '《于佳宜的成长日记》的创作手记：星光国际幼儿园的世界观、创作原则、K1-S1 目录、十八学期计划，以及这个纯静态网站的制作方式。',
+  description: '《佳宜时光》的创作手记：星光国际幼儿园的世界观、创作原则、K1-S1 目录、十八学期计划，以及这个纯静态网站的制作方式。',
   render: () => `
     <div class="page page--about">
       <section class="about-hero">
@@ -98,7 +98,7 @@ export const aboutPage = {
           <div class="about-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>关于这个系列</p>
             <h1>一个三岁女孩，<br />刚刚开始的小世界。</h1>
-            <p class="about-hero__lead">《于佳宜的成长日记》是一套原创中文儿童成长故事。第一册记录三岁女孩于佳宜在幼儿园小班上学期的 35 天。</p>
+            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童成长故事。第一册记录三岁女孩于佳宜在幼儿园小班上学期的 35 天。</p>
             <div class="about-hero__meta">
               <span>${icon('book')} K1-S1 · 35 篇</span>
               <span>${icon('user')} 3—4 岁 · 亲子共读</span>
@@ -126,7 +126,7 @@ export const aboutPage = {
             </article>
             <article class="worldview-card">
               <span class="worldview-card__icon">${icon('clock')}</span>
-              <h3>2022—2023 学年</h3>
+              <h3>小班上学期</h3>
               <p>故事从八月末的准备日开始，到一月最后一天结束。秋天入园，冬天收尾。日期、天气和衣物都尽量连续，上一件小事会在下一周留下痕迹。</p>
             </article>
             <article class="worldview-card">
@@ -137,7 +137,7 @@ export const aboutPage = {
           </div>
           <blockquote class="about-quote">
             “我们想记录的不是一个孩子如何变得优秀，而是一个孩子如何慢慢认识自己，也认识别人。”
-            <cite>——《于佳宜的成长日记》创作组</cite>
+            <cite>——《佳宜时光》创作组</cite>
           </blockquote>
         </section>
 
@@ -287,7 +287,7 @@ export const aboutPage = {
             <h2>${site.title}</h2>
             <p>${site.english} · ${site.semester} · ${site.semesterCode}</p>
             <p class="about-footer-card__small">本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。插画为原创 AI 生成画面，不使用任何已有出版物的插图或角色形象。</p>
-            <span>© ${site.copyrightYear} Joye's Little Big World 创作组</span>
+            <span>© Joye's Golden Times 创作组</span>
           </div>
         </aside>
       </div>

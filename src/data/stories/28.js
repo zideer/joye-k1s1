@@ -1,8 +1,8 @@
 export default {
   id: 28,
   title: '张申浦没有打败大怪兽',
-  date: '2023-01-10',
-  age: '3 岁',
+  date: '2024-01-10',
+  age: '3 岁 6 个月',
   chapter: 4,
   category: 'growth',
   keywords: ['张申浦', '打怪兽', '输赢', '再来一次', '游戏规则'],

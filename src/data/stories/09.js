@@ -1,8 +1,8 @@
 export default {
   id: 9,
   title: '魏佳悦的公主裙',
-  date: '2022-09-20',
-  age: '3 岁',
+  date: '2023-09-20',
+  age: '3 岁 2 个月',
   chapter: 2,
   category: 'friendship',
   keywords: ['魏佳悦', '公主裙', '纸皇冠', '杨依鹿', '美工区'],

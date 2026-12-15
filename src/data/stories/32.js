@@ -1,8 +1,8 @@
 export default {
   id: 32,
   title: '我自己吃饭啦',
-  date: '2023-01-17',
-  age: '3 岁',
+  date: '2024-01-17',
+  age: '3 岁 6 个月',
   chapter: 5,
   category: 'growth',
   keywords: ['自己吃饭', '小勺子', '午饭', '何老师', '长大了'],

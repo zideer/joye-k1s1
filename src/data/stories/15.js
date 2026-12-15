@@ -1,8 +1,8 @@
 export default {
   id: 15,
   title: '颜料跑到哪里去了',
-  date: '2022-11-02',
-  age: '3 岁',
+  date: '2023-11-02',
+  age: '3 岁 3 个月',
   chapter: 3,
   category: 'imagination',
   keywords: ['颜料', '混色', '美工区', '颜色', '手印'],

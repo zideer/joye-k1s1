@@ -1,8 +1,8 @@
 export default {
   id: 23,
   title: '谁拿走了我的小兔子',
-  date: '2022-12-20',
-  age: '3 岁',
+  date: '2023-12-20',
+  age: '3 岁 5 个月',
   chapter: 4,
   category: 'school',
   keywords: ['小兔子', '寻找', '玩具', '张申浦', '道歉'],

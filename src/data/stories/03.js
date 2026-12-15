@@ -1,8 +1,8 @@
 export default {
   id: 3,
   title: '幼儿园在哪里呀',
-  date: '2022-08-27',
-  age: '3 岁',
+  date: '2023-08-27',
+  age: '3 岁 1 个月',
   chapter: 1,
   category: 'school',
   keywords: ['幼儿园', '路线', '林老师', '向日葵', '第一次'],

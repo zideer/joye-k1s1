@@ -1,8 +1,8 @@
 export default {
   id: 8,
   title: '李文允有一个秘密',
-  date: '2022-09-14',
-  age: '3 岁',
+  date: '2023-09-14',
+  age: '3 岁 2 个月',
   chapter: 2,
   category: 'friendship',
   keywords: ['李文允', '小汽车', '秘密', '玩具角', '好朋友'],

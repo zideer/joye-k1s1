@@ -1,8 +1,8 @@
 export default {
   id: 7,
   title: '幼儿园的午睡时间',
-  date: '2022-09-08',
-  age: '3 岁',
+  date: '2023-09-08',
+  age: '3 岁 1 个月',
   chapter: 1,
   category: 'school',
   keywords: ['午睡', '何老师', '窗帘缝', '小秘密', '睡不着'],

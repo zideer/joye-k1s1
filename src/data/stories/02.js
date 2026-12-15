@@ -1,8 +1,8 @@
 export default {
   id: 2,
   title: '我的小书包',
-  date: '2022-08-20',
-  age: '3 岁',
+  date: '2023-08-20',
+  age: '3 岁 1 个月',
   chapter: 1,
   category: 'family',
   keywords: ['书包', '小汽车', '小太阳挂件', '整理', '入园准备'],

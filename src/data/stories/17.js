@@ -1,8 +1,8 @@
 export default {
   id: 17,
   title: '李文允妈妈是我的钢琴老师',
-  date: '2022-11-15',
-  age: '3 岁',
+  date: '2023-11-15',
+  age: '3 岁 4 个月',
   chapter: 3,
   category: 'friendship',
   keywords: ['钢琴课', '李老师', '李文允', '音乐教室', '小贴纸'],

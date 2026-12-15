@@ -1,8 +1,8 @@
 export default {
   id: 35,
   title: '明年春天，我们还在一起玩',
-  date: '2023-01-20',
-  age: '3 岁',
+  date: '2024-01-20',
+  age: '3 岁 6 个月',
   chapter: 5,
   category: 'season',
   keywords: ['放假', '春天', '再见', '小豆子', '好朋友'],

@@ -1,8 +1,8 @@
 export default {
   id: 6,
   title: '我的小椅子不见了',
-  date: '2022-09-05',
-  age: '3 岁',
+  date: '2023-09-04',
+  age: '3 岁 1 个月',
   chapter: 1,
   category: 'school',
   keywords: ['小椅子', '贴纸', '误会', '魏佳悦', '教室'],

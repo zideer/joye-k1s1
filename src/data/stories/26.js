@@ -1,8 +1,8 @@
 export default {
   id: 26,
   title: '下雨天不能去操场',
-  date: '2023-01-03',
-  age: '3 岁',
+  date: '2024-01-03',
+  age: '3 岁 5 个月',
   chapter: 4,
   category: 'season',
   keywords: ['下雨天', '雨滴赛跑', '纸船', '室内游戏', '港口'],

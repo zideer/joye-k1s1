@@ -1,8 +1,8 @@
 export default {
   id: 24,
   title: '我今天有一点点想妈妈',
-  date: '2022-12-22',
-  age: '3 岁',
+  date: '2023-12-22',
+  age: '3 岁 5 个月',
   chapter: 4,
   category: 'emotion',
   keywords: ['想妈妈', '午睡', '何老师', '李文允', '全家福'],

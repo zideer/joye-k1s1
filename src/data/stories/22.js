@@ -1,8 +1,8 @@
 export default {
   id: 22,
   title: '我把鞋子穿反了',
-  date: '2022-12-15',
-  age: '3 岁',
+  date: '2023-12-15',
+  age: '3 岁 5 个月',
   chapter: 4,
   category: 'growth',
   keywords: ['鞋子', '穿反', '左右', '小太阳', '自己穿'],

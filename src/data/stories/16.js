@@ -1,8 +1,8 @@
 export default {
   id: 16,
   title: '会跳舞的小脚丫',
-  date: '2022-11-08',
-  age: '3 岁',
+  date: '2023-11-08',
+  age: '3 岁 3 个月',
   chapter: 3,
   category: 'imagination',
   keywords: ['音乐', '跳舞', '小脚丫', '手风琴', '企鹅舞'],

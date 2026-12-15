@@ -1,8 +1,8 @@
 export default {
   id: 19,
   title: '公主裙上的小水滴',
-  date: '2022-11-29',
-  age: '3 岁',
+  date: '2023-11-29',
+  age: '3 岁 4 个月',
   chapter: 3,
   category: 'emotion',
   keywords: ['公主裙', '小水滴', '云朵', '围裙', '办法'],

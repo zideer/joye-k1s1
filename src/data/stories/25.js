@@ -1,8 +1,8 @@
 export default {
   id: 25,
   title: '方嘉桐和纸飞机',
-  date: '2022-12-27',
-  age: '3 岁',
+  date: '2023-12-27',
+  age: '3 岁 5 个月',
   chapter: 4,
   category: 'friendship',
   keywords: ['纸飞机', '方嘉桐', '救援', '晾衣杆', '机场'],

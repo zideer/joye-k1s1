@@ -1,8 +1,8 @@
 export default {
   id: 21,
   title: '幼儿园的第一张画',
-  date: '2022-12-13',
-  age: '3 岁',
+  date: '2023-12-13',
+  age: '3 岁 5 个月',
   chapter: 3,
   category: 'imagination',
   keywords: ['画画', '第一张画', '向日葵', '妈妈', '晾画'],

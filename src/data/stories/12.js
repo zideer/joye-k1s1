@@ -1,8 +1,8 @@
 export default {
   id: 12,
   title: '我们一起搭积木',
-  date: '2022-10-11',
-  age: '3 岁',
+  date: '2023-10-11',
+  age: '3 岁 3 个月',
   chapter: 2,
   category: 'friendship',
   keywords: ['积木', '城堡', '车库', '合作', '商量'],

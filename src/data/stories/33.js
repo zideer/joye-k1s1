@@ -1,8 +1,8 @@
 export default {
   id: 33,
   title: '窗台上的小豆子',
-  date: '2023-01-18',
-  age: '3 岁',
+  date: '2024-01-18',
+  age: '3 岁 6 个月',
   chapter: 5,
   category: 'season',
   keywords: ['小豆子', '窗台', '发芽', '等待', '林老师'],

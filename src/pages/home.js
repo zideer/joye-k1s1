@@ -12,7 +12,7 @@ import { readCount } from '../utils/storage.js';
 const hero = () => `
   <section class="hero">
     <div class="hero__text">
-      <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 小一班 · 2022—2023</p>
+      <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 小一班</p>
       <h1 class="hero__title">你好，幼儿园！<br /><span class="hero__name">我是于佳宜。</span></h1>
       <p class="hero__subtitle">这是我三岁时的故事，也是我和好朋友们第一次相遇的地方。</p>
       <div class="hero__actions">
@@ -219,12 +219,12 @@ const recommendation = () => {
 
 const entryTimeline = () => {
   const milestones = [
-    { date: '2022-08-06', title: '名字被打印出来', text: '爸爸写的程序里，第一次出现“于佳宜”。', href: '#/stories/1' },
-    { date: '2022-08-20', title: '有了自己的小书包', text: '姜黄色，挂着一颗小太阳。', href: '#/stories/2' },
-    { date: '2022-08-27', title: '认一认去幼儿园的路', text: '林老师在门口，送了一颗太阳贴纸。', href: '#/stories/3' },
-    { date: '2022-08-31', title: '练习说再见', text: '手心亲一下，就是妈妈一直陪着的意思。', href: '#/stories/4' },
-    { date: '2022-09-01', title: '入园第一天', text: '哭了，也找到了贴太阳的小柜子。', href: '#/stories/5' },
-    { date: '2023-01-20', title: '学期最后一天', text: '成长小口袋里，装着一整个学期。', href: '#/stories/35' }
+    { date: '2023-08-06', title: '名字被打印出来', text: '爸爸写的程序里，第一次出现“于佳宜”。', href: '#/stories/1' },
+    { date: '2023-08-20', title: '有了自己的小书包', text: '姜黄色，挂着一颗小太阳。', href: '#/stories/2' },
+    { date: '2023-08-27', title: '认一认去幼儿园的路', text: '林老师在门口，送了一颗太阳贴纸。', href: '#/stories/3' },
+    { date: '2023-08-31', title: '练习说再见', text: '手心亲一下，就是妈妈一直陪着的意思。', href: '#/stories/4' },
+    { date: '2023-09-01', title: '入园第一天', text: '哭了，也找到了贴太阳的小柜子。', href: '#/stories/5' },
+    { date: '2024-01-20', title: '学期最后一天', text: '成长小口袋里，装着一整个学期。', href: '#/stories/35' }
   ];
   return `
     <section class="section timeline-section">

@@ -1,8 +1,8 @@
 export default {
   id: 10,
   title: '方嘉桐爸爸的汽车',
-  date: '2022-09-27',
-  age: '3 岁',
+  date: '2023-09-27',
+  age: '3 岁 2 个月',
   chapter: 2,
   category: 'friendship',
   keywords: ['方嘉桐', '汽车', '轮子', '工程师爸爸', '分享'],

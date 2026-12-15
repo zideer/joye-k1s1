@@ -1,8 +1,8 @@
 export default {
   id: 18,
   title: '方嘉桐的轮子研究所',
-  date: '2022-11-22',
-  age: '3 岁',
+  date: '2023-11-22',
+  age: '3 岁 4 个月',
   chapter: 3,
   category: 'imagination',
   keywords: ['轮子', '研究所', '斜坡', '实验', '方嘉桐'],

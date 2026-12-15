@@ -1,8 +1,8 @@
 export default {
   id: 20,
   title: '申浦的超级英雄任务',
-  date: '2022-12-06',
-  age: '3 岁',
+  date: '2023-12-06',
+  age: '3 岁 4 个月',
   chapter: 3,
   category: 'growth',
   keywords: ['张申浦', '英雄', '帮忙', '任务', '保护'],

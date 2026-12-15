@@ -1,8 +1,8 @@
 export default {
   id: 11,
   title: '张申浦要变成奥特曼',
-  date: '2022-09-30',
-  age: '3 岁',
+  date: '2023-09-30',
+  age: '3 岁 2 个月',
   chapter: 2,
   category: 'imagination',
   keywords: ['张申浦', '奥特曼', '小披风', '吓一跳', '变身信号'],
