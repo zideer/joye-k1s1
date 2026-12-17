@@ -15,7 +15,7 @@ export const site = {
   repoName: 'joye-k1s1',
   ageRange: '3—4 岁 · 亲子共读',
   theme: '让每一次小小的勇敢，都算数。',
-  motto: '三岁的九月，幼儿园开门了。'
+  motto: '三岁，去上幼儿园。'
 };
 
 const stagePlan = [
